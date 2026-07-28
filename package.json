@@ -43,7 +43,7 @@
     "@vitejs/plugin-react": "^4.3.0",
     "autoprefixer": "^10.4.20",
     "electron": "^33.4.11",
-    "electron-builder": "^25.1.0",
+    "electron-builder": "^26.15.3",
     "electron-vite": "^2.3.0",
     "eslint": "^9.15.0",
     "postcss": "^8.4.49",
